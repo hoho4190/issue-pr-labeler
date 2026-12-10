@@ -35,12 +35,12 @@ jobs:
       LICENSED_CONFIG_PATH: .github/license-check-config.yml
 
     steps:
-      - uses: actions/checkout@v6.0.2 # → permissions: contents: read
+      - uses: actions/checkout@v7.0.1 # → permissions: contents: read
         with:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: '.nvmrc'
 
@@ -48,7 +48,7 @@ jobs:
         run: npm ci
 
       - name: Setup Ruby
-        uses: ruby/setup-ruby@v1.320.0
+        uses: ruby/setup-ruby@v1.349.0
         with:
           ruby-version: ruby
 
