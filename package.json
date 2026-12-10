@@ -72,7 +72,7 @@
     "@rollup/plugin-typescript": "^12.3.1",
     "@types/is-glob": "^4.0.4",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.13.3",
+    "@types/node": "^24.19.4",
     "@types/picomatch": "^4.0.3",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
