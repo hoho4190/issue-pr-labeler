@@ -27,8 +27,6 @@
         "github.vscode-github-actions",
         // Pull request integration
         "github.vscode-pull-request-github",
-        // Todo tree
-        "gruntfuggly.todo-tree",
         // Markdown authoring toolkit
         "yzhang.markdown-all-in-one",
         // Markdown preview theme
@@ -52,10 +50,7 @@
         },
 
         // timonwong.shellcheck: use shellcheck binary installed in the container
-        "shellcheck.executablePath": "/usr/local/bin/shellcheck",
-
-        // gruntfuggly.todo-tree: use ripgrep binary installed in the container
-        "todo-tree.ripgrep.ripgrep": "/usr/local/bin/rg"
+        "shellcheck.executablePath": "/usr/local/bin/shellcheck"
       }
     }
   },
